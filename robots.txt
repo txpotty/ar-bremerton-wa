@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://antsrodentsbremerton.com/sitemap.xml
